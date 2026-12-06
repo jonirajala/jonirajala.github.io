@@ -1,27 +1,4 @@
 ---
-layout: default
+layout: home
+list_title: posts
 ---
-<main class="wrap archive">
-  <h1 class="archive-heading">posts</h1>
-  {% if site.posts.size > 0 %}
-  <ol class="article-list" role="list">
-    {% for post in site.posts %}
-    {% assign summary = post.summary | default: post.excerpt | strip_html | strip_newlines | normalize_whitespace | truncatewords: 34 %}
-    <li>
-      <a class="article-row{% if post.image %} article-row--illustrated{% endif %}" href="{{ post.url | relative_url }}">
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
-        <div>
-          <h2>{{ post.title | escape }}</h2>
-          {% if summary != empty %}<p>{{ summary | escape_once }}</p>{% endif %}
-        </div>
-        {% if post.image %}
-        <div class="thumbnail">
-          <img src="{{ post.image | relative_url | escape }}" alt="{{ post.image_alt | escape }}" loading="lazy" decoding="async">
-        </div>
-        {% endif %}
-      </a>
-    </li>
-    {% endfor %}
-  </ol>
-  {% endif %}
-</main>
