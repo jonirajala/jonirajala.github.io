@@ -2,7 +2,11 @@
 layout: default
 ---
 <main class="wrap archive">
-  <h1 class="archive-heading">posts</h1>
+  <header class="archive-intro">
+    <h1><span aria-hidden="true">👋</span> Welcome to {{ site.title | escape }}</h1>
+    <p>Hi, I’m Joni. I write about what I’m learning through experiments and research.</p>
+  </header>
+  <h2 class="archive-heading">posts</h2>
   {% if site.posts.size > 0 %}
   <ol class="article-list" role="list">
     {% for post in site.posts %}
@@ -11,7 +15,7 @@ layout: default
       <a class="article-row{% if post.image %} article-row--illustrated{% endif %}" href="{{ post.url | relative_url }}">
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
         <div>
-          <h2>{{ post.title | escape }}</h2>
+          <h3>{{ post.title | escape }}</h3>
           {% if summary != empty %}<p>{{ summary | escape_once }}</p>{% endif %}
         </div>
         {% if post.image %}
