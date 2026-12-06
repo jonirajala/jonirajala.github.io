@@ -1,7 +1,8 @@
 ---
 title: "tokidoki is moving"
 summary: "A reusable outline for documenting a question, an experiment, and what the evidence supports."
-image: /assets/images/robo.png
+image: /assets/images/robo.jpeg
+image_alt: "Tokidoki’s robot arm mounted on a rolling cart in a kitchen."
 ---
 
 https://github.com/jonirajala/tokidoki-robot
