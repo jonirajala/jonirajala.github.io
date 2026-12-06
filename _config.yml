@@ -1,5 +1,4 @@
 title: tokidoki
-theme: minima
 url: https://jonirajala.github.io
 baseurl: ""
 permalink: /articles/:title/
@@ -10,4 +9,4 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: post
+      layout: article

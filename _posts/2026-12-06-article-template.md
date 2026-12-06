@@ -1,13 +1,11 @@
 ---
 title: "Research article template"
-description: "A reusable outline for documenting a question, an experiment, and what the evidence supports."
+summary: "A reusable outline for documenting a question, an experiment, and what the evidence supports."
 image: /assets/images/article-template.png
 image_alt: "Three connected steps labeled Question, Method, and Evidence."
 ---
 
 Use this outline for one research question. Open with the result in one or two sentences, including the conditions under which you observed it.
-
-![{{ page.image_alt }}]({{ page.image | relative_url }})
 
 ## Question
 
