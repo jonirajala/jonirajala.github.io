@@ -28,4 +28,4 @@ Couple things that we need to change into the next version:
 - Better overhead cam or lidar? (with just current cam automatic navigation / slam is not that stable)
 - Bigger frontwheels (the ikea cart wheels are too small and have hard time going over rugs)
 - Motors are way too loud for some reason
-
+- Replace the macbook with rasperrypi
