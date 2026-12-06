@@ -1,6 +1,9 @@
+title: Tokidoki
 url: https://jonirajala.github.io
-baseurl: /tokidoki
+baseurl: ""
 permalink: /articles/:title/
+exclude:
+  - README.md
 defaults:
   - scope:
       path: ""

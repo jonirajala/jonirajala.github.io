@@ -1,17 +1,15 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }} · Tokidoki</title>
-</head>
-<body>
-  <nav aria-label="Journal"><a href="{{ '/' | relative_url }}">Tokidoki</a></nav>
-  <main>
-    <article>
+---
+layout: default
+---
+<main class="wrap reading">
+  <article>
+    <header class="article-header">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
       <h1>{{ page.title | escape }}</h1>
+      {% if page.summary %}<p>{{ page.summary | escape }}</p>{% endif %}
+    </header>
+    <div class="prose">
       {{ content }}
-    </article>
-  </main>
-</body>
-</html>
+    </div>
+  </article>
+</main>
