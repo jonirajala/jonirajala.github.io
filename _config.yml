@@ -1,0 +1,9 @@
+url: https://jonirajala.github.io
+baseurl: /tokidoki
+permalink: /articles/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article

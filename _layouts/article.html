@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Tokidoki</title>
+</head>
+<body>
+  <nav aria-label="Journal"><a href="{{ '/' | relative_url }}">Tokidoki</a></nav>
+  <main>
+    <article>
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </article>
+  </main>
+</body>
+</html>

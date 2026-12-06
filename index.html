@@ -1,0 +1,21 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tokidoki</title>
+</head>
+<body>
+  <main>
+    {% if site.posts.size > 0 %}
+    <ul>
+      {% for article in site.posts %}
+      <li><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </main>
+</body>
+</html>
